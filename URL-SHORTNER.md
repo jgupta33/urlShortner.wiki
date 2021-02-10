@@ -3,8 +3,9 @@
 This is the Nodejs Application to shorten the URL using the UUID package with MongoDB Database.
 ***
 
-The application database can be accessed on the link-
+The application can be accessed on the link (All Database Records)-
 https://urlshortned.herokuapp.com/
+
 ***
 
 
